@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there 👋<br>🚀 About Me<br>I'm Patrick Zvenyika, tech enthusiast.
+Hi there 👋I'm Patrick Zvenyika, tech enthusiast.
 
 
 ## 🌐 Socials:
