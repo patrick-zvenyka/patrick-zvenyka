@@ -10,16 +10,9 @@
   <!-- <img src="https://www.gitskins.com/api/section/stats?username=patrick-zvenyika&theme=github-dark&mode=dark" alt="patrick-zvenyika's GitHub Stats" width="49%" /> -->
   <img src="https://streak-stats.demolab.com/?user=patrick-zvenyika&theme=nightowl&hide_border=true&cache_seconds=86400" alt="patrick-zvenyika's GitHub Streak"  />
 </p>
-
-<!-- <p align="center">
+<p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=patrick-zvenyika&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=patrick-zvenyika&theme=github-dark&mode=dark" alt="patrick-zvenyika's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=patrick-zvenyika&theme=github-dark&mode=dark" alt="patrick-zvenyika's Activity Graph" />
-</p>
+</p> 
 
 ## 🛠️ Languages & Tools
 
